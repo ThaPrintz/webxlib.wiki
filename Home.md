@@ -6,3 +6,6 @@ webxlib is an easy-to-use HTTP Framework comprised of a Socket class, which offe
 
 ## webxlib API reference  
 Here you can find full documentation for the entire webxlib library. Every function, of every class fully explained as well as example uses.
+
+## About webxlib  
+webxlib was written in full by Skyler Nelson(ThaPrintz) for educational purposes (learning the ins and outs of HTTP as well as Microsoft's Sockets implementation), as well as to server as the backbone of my personal web API Server which hosts my online interactive resume at skylers.work
